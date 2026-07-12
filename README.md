@@ -9,5 +9,5 @@ This is a React project built using [Create React App](https://github.com/facebo
 Install dependencies:
 
 ```bash```
-npm install
+npm installl
 npm install
