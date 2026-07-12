@@ -10,4 +10,4 @@ Install dependencies:
 
 ```bash```
 npm installl
-npm install
+npm installl
