@@ -5,7 +5,7 @@ const Navbar = () => {
     <nav style={styles.navbar}>
       <div style={styles.logoContainer}>
         <div style={styles.avatar}>AI</div>
-        <h1 style={styles.title}>PrathmeshTools</h1>
+        <h1 style={styles.title}>Prathmeshlawda</h1>
       </div>
     </nav>
   );
