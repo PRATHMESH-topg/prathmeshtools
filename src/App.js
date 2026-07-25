@@ -13,13 +13,13 @@ const App = () => {
           title="Text to Speech"
           buttonLabel="TextToSpeech"
           link="/text-to-speech"
-          image={textToSpeechImg}
+          image={textSummarizationImg}
         />
         <FeatureBox
           title="Text Summarization"
           buttonLabel="EnterText"
           link="/text-summarization"
-          image={textSummarizationImg}
+          image={textToSpeechImg}
         />
       </div>
       <Routes>
